@@ -72,6 +72,7 @@ defaults:
 env:
   GENERAL_CONFIG_FILE: configs/DIY-General.config
   DIY_SCRIPT: scripts/DIY-script.sh
+  OPENWRT_PATH: /mnt/openwrt
   TZ: Asia/Shanghai
   WRT_NAME: ${{ inputs.wrt_name }}
   WRT_SSID: ${{ inputs.wrt_ssid }}
