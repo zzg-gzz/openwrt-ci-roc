@@ -350,13 +350,13 @@ git clone --depth=1  https://github.com/onlineY/luci-app-cloudflared   package/l
 
 #安装和更新软件包  # Copyright (C) 2026 VIKINGYFY  ——from https://github.com/VIKINGYFY/OpenWRT-CI/blob/main/Scripts/Packages.sh
 UPDATE_PACKAGE() {
-	local PKG_NAME=$1
-	local PKG_REPO=$2
-	local PKG_BRANCH=$3
-	local PKG_SPECIAL=$4
-	local PKG_LIST=("$PKG_NAME" $5)  # 第5个参数为自定义名称列表
+    local PKG_NAME=${1:?缺少软件包名称}
+	local PKG_REPO=${2:?缺少仓库地址}
+	local PKG_BRANCH=${3:-main}
+	local PKG_SPECIAL=${4:-}
+	local PKG_LIST=("$PKG_NAME" ${5:-})  # 第5个参数为自定义名称列表
 	local REPO_NAME=${PKG_REPO#*/}
-
+	
 	echo " "
 
 	# 删除本地可能存在的不同名称的软件包
