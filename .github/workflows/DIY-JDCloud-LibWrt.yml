@@ -9,7 +9,7 @@ on:
           - '25.12-nss'
         description: '源码分支'
         required: true
-        default: 'main-nss'
+        default: '25.12-nss'
         type: choice
       WRT_NAME:
         description: '固件名称'
