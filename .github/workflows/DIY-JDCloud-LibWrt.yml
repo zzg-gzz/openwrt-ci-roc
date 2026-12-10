@@ -14,7 +14,7 @@ on:
       WRT_NAME:
         description: '固件名称'
         required: false
-        default: 'Lib'
+        default: 'ZLib'
         type: string
       WRT_SSID:
         description: 'WIfi-SSID'
